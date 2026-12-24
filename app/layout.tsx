@@ -1,0 +1,1 @@
+import "./globals.css"; export const metadata = {title:"MongoDB Report Builder",description:"Select records and generate PDF reports"}; export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body>{children}</body></html>}

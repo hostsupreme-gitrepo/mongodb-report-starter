@@ -1,0 +1,1 @@
+@tailwind base;@tailwind components;@tailwind utilities;body{background:#f4f7fb;color:#18243a}button:disabled{opacity:.45;cursor:not-allowed}
